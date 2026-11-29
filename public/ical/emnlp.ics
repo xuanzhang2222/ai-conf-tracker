@@ -101,4 +101,18 @@ SUMMARY:EMNLP 2026 · 会议结束
 URL:https://2026.emnlp.org/
 DTSTART;VALUE=DATE:20261029
 END:VEVENT
+BEGIN:VEVENT
+UID:emnlp-2027-workshop-proposal@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:EMNLP 2027 · 联合 Workshop 提案截止
+URL:https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027
+DTSTART:20260905T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:emnlp-2027-workshop-proposal-notification@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:EMNLP 2027 · 联合 Workshop 提案录用通知
+URL:https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027
+DTSTART;VALUE=DATE:20261002
+END:VEVENT
 END:VCALENDAR

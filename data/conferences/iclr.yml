@@ -8,8 +8,9 @@ dblp: conf/iclr
 editions:
   - year: 2027
     website: https://iclr.cc/Conferences/2027
-    venue: { city: TBD, country: USA, mode: onsite }
+    venue: { city: San Francisco, country: USA, mode: onsite }
     sources:
+      - { url: https://iclr.cc/Conferences/2027, label: ICLR 2027 Official Website, source_type: official_announcement, verified_at: 2026-11-29T01:08:23Z }
       - &dates { url: https://iclr.cc/Conferences/2027/Dates, label: ICLR 2027 Dates and Deadlines, source_type: official_dates, verified_at: 2026-11-28T01:06:01Z }
       - &cfp { url: https://iclr.cc/Conferences/2027/CallForPapers, label: ICLR 2027 Call for Papers, source_type: official_cfp, verified_at: 2026-11-28T01:06:01Z }
       - &workshops-cfp { url: https://iclr.cc/Conferences/2027/CallForWorkshops, label: ICLR 2027 Workshop CFP, source_type: official_cfp, verified_at: 2026-11-28T01:06:01Z }

@@ -37,4 +37,18 @@ SUMMARY:ACL 2027 · 主会结束
 URL:https://2027.aclweb.org/calls/main/
 DTSTART;VALUE=DATE:20270822
 END:VEVENT
+BEGIN:VEVENT
+UID:acl-2027-workshop-proposal@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:ACL 2027 · 联合 Workshop 提案截止
+URL:https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027
+DTSTART:20260905T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:acl-2027-workshop-proposal-notification@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:ACL 2027 · 联合 Workshop 提案录用通知
+URL:https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027
+DTSTART;VALUE=DATE:20261002
+END:VEVENT
 END:VCALENDAR

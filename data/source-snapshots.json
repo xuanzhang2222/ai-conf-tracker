@@ -232,12 +232,12 @@
     "content_bytes": 11470
   },
   "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027": {
-    "hash": "056112cbadf30379ebf6c290e474d7fafcf92a24c1335b386e41c736f45e80d7",
-    "checked_at": "2026-11-28T10:35:25.058Z",
+    "hash": "5cc92dcf0b781bd1d3fee712e7da3c77e69af75dc65ca484a606cf5d74f6cdb0",
+    "checked_at": "2026-11-29T01:09:58.678Z",
     "conference_id": "acl",
     "conference": "ACL 2027",
     "label": "ACL 2027 Joint Workshop Call",
-    "content_bytes": 34892
+    "content_bytes": 34938
   },
   "https://acmmm.hosting2.acm.org/": {
     "hash": "2c64039bcae43260a8c5f80bda91d92db2ee8c6a12c1bc9150cb0f54167da46f",
@@ -249,7 +249,7 @@
   },
   "https://2027.coling-iccl.org/": {
     "hash": "da24757162835b7c46cc8ffffde15d8bebf2bf5c30239d2a6d9ee9435aea4709",
-    "checked_at": "2026-11-28T10:35:25.058Z",
+    "checked_at": "2026-11-29T01:09:58.657Z",
     "conference_id": "coling",
     "conference": "COLING 2027",
     "label": "COLING 2027 官方 Important Dates",
@@ -313,19 +313,19 @@
   },
   "https://cvpr.thecvf.com/Conferences/2027/Dates": {
     "hash": "4864b723c98ee791fffe5742d430ccb8fabc713eff694190a2ea2a8722a28838",
-    "checked_at": "2026-11-28T10:35:25.058Z",
+    "checked_at": "2026-11-29T01:09:59.516Z",
     "conference_id": "cvpr",
     "conference": "CVPR 2027",
     "label": "CVPR 2027 Dates and Deadlines",
-    "content_bytes": 72913
+    "content_bytes": 72920
   },
   "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops": {
     "hash": "7df95c30fc30adaad2e7c66e7f189e2fc898b44179bb4ffcc2598f417ef2c2ab",
-    "checked_at": "2026-11-28T10:35:25.058Z",
+    "checked_at": "2026-11-29T01:09:59.488Z",
     "conference_id": "cvpr",
     "conference": "CVPR 2027",
     "label": "CVPR 2027 Call for Workshops",
-    "content_bytes": 51818
+    "content_bytes": 51825
   },
   "https://www.thecvf.com/?p=137": {
     "hash": "cbd4e8ea89db6d034084e0c227aedad7b243c1e76abb22668ebdd2997012a87f",
@@ -822,5 +822,53 @@
     "conference": "WWW 2028",
     "label": "ACM Web Conference Series Future Conferences",
     "content_bytes": 4197
+  },
+  "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/": {
+    "hash": "c9bd95006350830da6e2aecb47b71b4c82a9b8c6e930d931ce3154a00bb0a679",
+    "checked_at": "2026-11-29T01:09:58.697Z",
+    "conference_id": "ijcai",
+    "conference": "IJCAI 2027",
+    "label": "IJCAI 2027 AI4Science CFP",
+    "content_bytes": 134671
+  },
+  "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/": {
+    "hash": "8a2987ec14ee2c34062c18759f1f9c62b28fb490ef9e9a201f59195f8c282ced",
+    "checked_at": "2026-11-29T01:09:58.718Z",
+    "conference_id": "ijcai",
+    "conference": "IJCAI 2027",
+    "label": "IJCAI 2027 AI and Health CFP",
+    "content_bytes": 142585
+  },
+  "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/": {
+    "hash": "cdf8843a9aca61c877bba8006416c281ef479d9e167806f202a0f620727f91c2",
+    "checked_at": "2026-11-29T01:09:58.707Z",
+    "conference_id": "ijcai",
+    "conference": "IJCAI 2027",
+    "label": "IJCAI 2027 AI for Social Good CFP",
+    "content_bytes": 134727
+  },
+  "https://iclr.cc/Conferences/2027": {
+    "hash": "7a0e940e94c5595f69728ed665ce35f069c9350c4a7be0d5950c7a851864ee91",
+    "checked_at": "2026-11-29T01:09:59.478Z",
+    "conference_id": "iclr",
+    "conference": "ICLR 2027",
+    "label": "ICLR 2027 Official Website",
+    "content_bytes": 58799
+  },
+  "https://2027.naacl.org/calls/workshops/": {
+    "hash": "b9bc330f7865f2093b1a574d107c25eb1c8634340cca752ffb89ef09ef912ac7",
+    "checked_at": "2026-11-29T01:09:58.838Z",
+    "conference_id": "naacl",
+    "conference": "NAACL 2027",
+    "label": "NAACL 2027 Call for Workshop Proposals",
+    "content_bytes": 24010
+  },
+  "https://2027.coling-iccl.org/calls/workshop_proposals/": {
+    "hash": "1d3223aa9c0485e64585bd4cfba59ae11af13847b7213753e1e1b9a3a06a4fa3",
+    "checked_at": "2026-11-29T01:09:58.941Z",
+    "conference_id": "coling",
+    "conference": "COLING 2027",
+    "label": "COLING 2027 Call for Workshop Proposals",
+    "content_bytes": 23161
   }
 }

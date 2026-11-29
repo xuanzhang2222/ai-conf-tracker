@@ -2093,7 +2093,7 @@
             "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
             "label": "ACL 2027 Joint Workshop Call",
             "source_type": "official_announcement",
-            "verified_at": "2026-08-21T01:05:22Z"
+            "verified_at": "2026-11-29T01:09:59Z"
           }
         ],
         "tracks": [
@@ -2218,6 +2218,44 @@
                   "label": "ACL 2027 Main Conference CFP",
                   "source_type": "official_cfp",
                   "verified_at": "2026-10-01T01:00:16Z"
+                }
+              }
+            ]
+          },
+          {
+            "id": "workshops",
+            "name": "Workshops",
+            "milestones": [
+              {
+                "id": "workshop-proposal",
+                "label": "联合 Workshop 提案截止",
+                "type": "paper_deadline",
+                "kind": "instant",
+                "at": "2026-09-04T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
+                  "label": "ACL 2027 Joint Workshop Call",
+                  "source_type": "official_announcement",
+                  "verified_at": "2026-11-29T01:09:59Z"
+                }
+              },
+              {
+                "id": "workshop-proposal-notification",
+                "label": "联合 Workshop 提案录用通知",
+                "type": "notification",
+                "kind": "date",
+                "date": "2026-10-02",
+                "date_status": "confirmed",
+                "action_required": false,
+                "source": {
+                  "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
+                  "label": "ACL 2027 Joint Workshop Call",
+                  "source_type": "official_announcement",
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               }
             ]
@@ -2888,7 +2926,7 @@
             "url": "https://2027.coling-iccl.org/",
             "label": "COLING 2027 官方 Important Dates",
             "source_type": "official_dates",
-            "verified_at": "2026-09-16T01:01:46Z"
+            "verified_at": "2026-11-29T01:09:59Z"
           },
           {
             "url": "https://2027.coling-iccl.org/calls/main_conference_papers/",
@@ -2925,6 +2963,12 @@
             "label": "COLING 2027 Joint Tutorial CFP",
             "source_type": "official_cfp",
             "verified_at": "2026-11-27T01:01:56Z"
+          },
+          {
+            "url": "https://2027.coling-iccl.org/calls/workshop_proposals/",
+            "label": "COLING 2027 Call for Workshop Proposals",
+            "source_type": "official_cfp",
+            "verified_at": "2026-11-29T01:09:59Z"
           }
         ],
         "tracks": [
@@ -2992,7 +3036,7 @@
                   "url": "https://2027.coling-iccl.org/",
                   "label": "COLING 2027 官方 Important Dates",
                   "source_type": "official_dates",
-                  "verified_at": "2026-09-16T01:01:46Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -3007,7 +3051,7 @@
                   "url": "https://2027.coling-iccl.org/",
                   "label": "COLING 2027 官方 Important Dates",
                   "source_type": "official_dates",
-                  "verified_at": "2026-09-16T01:01:46Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -3022,7 +3066,7 @@
                   "url": "https://2027.coling-iccl.org/",
                   "label": "COLING 2027 官方 Important Dates",
                   "source_type": "official_dates",
-                  "verified_at": "2026-09-16T01:01:46Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               }
             ]
@@ -3237,6 +3281,74 @@
                 }
               }
             ]
+          },
+          {
+            "id": "workshops",
+            "name": "Workshops",
+            "milestones": [
+              {
+                "id": "workshop-proposal",
+                "label": "联合 Workshop 提案截止",
+                "type": "paper_deadline",
+                "kind": "instant",
+                "at": "2026-09-04T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.coling-iccl.org/calls/workshop_proposals/",
+                  "label": "COLING 2027 Call for Workshop Proposals",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:09:59Z"
+                }
+              },
+              {
+                "id": "workshop-proposal-notification",
+                "label": "联合 Workshop 提案录用通知",
+                "type": "notification",
+                "kind": "date",
+                "date": "2026-10-02",
+                "date_status": "confirmed",
+                "action_required": false,
+                "source": {
+                  "url": "https://2027.coling-iccl.org/calls/workshop_proposals/",
+                  "label": "COLING 2027 Call for Workshop Proposals",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:09:59Z"
+                }
+              },
+              {
+                "id": "workshop-start",
+                "label": "Workshops 开始",
+                "type": "workshop_start",
+                "kind": "date",
+                "date": "2027-05-13",
+                "date_status": "confirmed",
+                "action_required": false,
+                "source": {
+                  "url": "https://2027.coling-iccl.org/",
+                  "label": "COLING 2027 官方 Important Dates",
+                  "source_type": "official_dates",
+                  "verified_at": "2026-11-29T01:09:59Z"
+                }
+              },
+              {
+                "id": "workshop-end",
+                "label": "Workshops 结束",
+                "type": "workshop_end",
+                "kind": "date",
+                "date": "2027-05-14",
+                "date_status": "confirmed",
+                "action_required": false,
+                "source": {
+                  "url": "https://2027.coling-iccl.org/",
+                  "label": "COLING 2027 官方 Important Dates",
+                  "source_type": "official_dates",
+                  "verified_at": "2026-11-29T01:09:59Z"
+                }
+              }
+            ]
           }
         ]
       }
@@ -3272,7 +3384,7 @@
             "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
             "label": "CVPR 2027 Dates and Deadlines",
             "source_type": "official_dates",
-            "verified_at": "2026-11-28T01:09:08Z"
+            "verified_at": "2026-11-29T01:08:23Z"
           },
           {
             "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
@@ -3290,7 +3402,7 @@
             "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops",
             "label": "CVPR 2027 Call for Workshops",
             "source_type": "official_cfp",
-            "verified_at": "2026-11-28T01:09:08Z"
+            "verified_at": "2026-11-29T01:08:23Z"
           }
         ],
         "tracks": [
@@ -3429,7 +3541,7 @@
                   "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
                   "label": "CVPR 2027 Dates and Deadlines",
                   "source_type": "official_dates",
-                  "verified_at": "2026-11-28T01:09:08Z"
+                  "verified_at": "2026-11-29T01:08:23Z"
                 }
               },
               {
@@ -3444,7 +3556,7 @@
                   "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
                   "label": "CVPR 2027 Dates and Deadlines",
                   "source_type": "official_dates",
-                  "verified_at": "2026-11-28T01:09:08Z"
+                  "verified_at": "2026-11-29T01:08:23Z"
                 }
               },
               {
@@ -3459,7 +3571,7 @@
                   "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
                   "label": "CVPR 2027 Dates and Deadlines",
                   "source_type": "official_dates",
-                  "verified_at": "2026-11-28T01:09:08Z"
+                  "verified_at": "2026-11-29T01:08:23Z"
                 }
               }
             ]
@@ -3482,7 +3594,39 @@
                   "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops",
                   "label": "CVPR 2027 Call for Workshops",
                   "source_type": "official_cfp",
-                  "verified_at": "2026-11-28T01:09:08Z"
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "workshop-proposal-notification",
+                "label": "Workshop 提案结果通知",
+                "type": "notification",
+                "kind": "instant",
+                "at": "2026-12-23T02:00:00",
+                "timezone": "UTC",
+                "original_timezone": "UTC",
+                "date_status": "confirmed",
+                "action_required": false,
+                "source": {
+                  "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+                  "label": "CVPR 2027 Dates and Deadlines",
+                  "source_type": "official_dates",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "workshop-large-audience-notice",
+                "label": "Workshop 大型场次报备截止（预计逾 300 人）",
+                "type": "artifact_deadline",
+                "kind": "date",
+                "date": "2027-04-01",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops",
+                  "label": "CVPR 2027 Call for Workshops",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
                 }
               },
               {
@@ -3499,7 +3643,41 @@
                   "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops",
                   "label": "CVPR 2027 Call for Workshops",
                   "source_type": "official_cfp",
-                  "verified_at": "2026-11-28T01:09:08Z"
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "workshop-poster-board-request",
+                "label": "Workshop 海报板申请截止（组织者）",
+                "type": "artifact_deadline",
+                "kind": "date",
+                "date": "2027-05-20",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops",
+                  "label": "CVPR 2027 Call for Workshops",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "workshop-special-room-request",
+                "label": "Workshop 特殊会场申请截止（组织者）",
+                "type": "artifact_deadline",
+                "kind": "date",
+                "date": "2027-05-20",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops",
+                  "label": "CVPR 2027 Call for Workshops",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
                 }
               },
               {
@@ -3514,7 +3692,7 @@
                   "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
                   "label": "CVPR 2027 Dates and Deadlines",
                   "source_type": "official_dates",
-                  "verified_at": "2026-11-28T01:09:08Z"
+                  "verified_at": "2026-11-29T01:08:23Z"
                 }
               },
               {
@@ -3529,7 +3707,7 @@
                   "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
                   "label": "CVPR 2027 Dates and Deadlines",
                   "source_type": "official_dates",
-                  "verified_at": "2026-11-28T01:09:08Z"
+                  "verified_at": "2026-11-29T01:08:23Z"
                 }
               }
             ]
@@ -3552,7 +3730,7 @@
                   "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops",
                   "label": "CVPR 2027 Call for Workshops",
                   "source_type": "official_cfp",
-                  "verified_at": "2026-11-28T01:09:08Z"
+                  "verified_at": "2026-11-29T01:08:23Z"
                 }
               },
               {
@@ -3569,7 +3747,7 @@
                   "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops",
                   "label": "CVPR 2027 Call for Workshops",
                   "source_type": "official_cfp",
-                  "verified_at": "2026-11-28T01:09:08Z"
+                  "verified_at": "2026-11-29T01:08:23Z"
                 }
               }
             ]
@@ -5152,7 +5330,7 @@
             "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
             "label": "EMNLP 2027 ACL Joint Workshop Announcement",
             "source_type": "official_announcement",
-            "verified_at": "2026-11-16T01:01:40Z"
+            "verified_at": "2026-11-29T01:09:59Z"
           },
           {
             "url": "https://2027.aclweb.org/assets/docs/Sponsorship_brochure_for_ACL_2027_Conferences_-_2026-11-11.pdf",
@@ -5177,7 +5355,7 @@
                   "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
                   "label": "EMNLP 2027 ACL Joint Workshop Announcement",
                   "source_type": "official_announcement",
-                  "verified_at": "2026-11-16T01:01:40Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -5191,7 +5369,7 @@
                   "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
                   "label": "EMNLP 2027 ACL Joint Workshop Announcement",
                   "source_type": "official_announcement",
-                  "verified_at": "2026-11-16T01:01:40Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -5205,7 +5383,7 @@
                   "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
                   "label": "EMNLP 2027 ACL Joint Workshop Announcement",
                   "source_type": "official_announcement",
-                  "verified_at": "2026-11-16T01:01:40Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -5219,7 +5397,7 @@
                   "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
                   "label": "EMNLP 2027 ACL Joint Workshop Announcement",
                   "source_type": "official_announcement",
-                  "verified_at": "2026-11-16T01:01:40Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -5233,7 +5411,7 @@
                   "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
                   "label": "EMNLP 2027 ACL Joint Workshop Announcement",
                   "source_type": "official_announcement",
-                  "verified_at": "2026-11-16T01:01:40Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -5247,7 +5425,7 @@
                   "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
                   "label": "EMNLP 2027 ACL Joint Workshop Announcement",
                   "source_type": "official_announcement",
-                  "verified_at": "2026-11-16T01:01:40Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -5261,7 +5439,7 @@
                   "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
                   "label": "EMNLP 2027 ACL Joint Workshop Announcement",
                   "source_type": "official_announcement",
-                  "verified_at": "2026-11-16T01:01:40Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -5275,7 +5453,7 @@
                   "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
                   "label": "EMNLP 2027 ACL Joint Workshop Announcement",
                   "source_type": "official_announcement",
-                  "verified_at": "2026-11-16T01:01:40Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -5289,7 +5467,7 @@
                   "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
                   "label": "EMNLP 2027 ACL Joint Workshop Announcement",
                   "source_type": "official_announcement",
-                  "verified_at": "2026-11-16T01:01:40Z"
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               },
               {
@@ -5318,6 +5496,44 @@
                   "label": "ACL 2027 Conferences Sponsorship Brochure",
                   "source_type": "official_announcement",
                   "verified_at": "2026-11-16T01:01:40Z"
+                }
+              }
+            ]
+          },
+          {
+            "id": "workshops",
+            "name": "Workshops",
+            "milestones": [
+              {
+                "id": "workshop-proposal",
+                "label": "联合 Workshop 提案截止",
+                "type": "paper_deadline",
+                "kind": "instant",
+                "at": "2026-09-04T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
+                  "label": "EMNLP 2027 ACL Joint Workshop Announcement",
+                  "source_type": "official_announcement",
+                  "verified_at": "2026-11-29T01:09:59Z"
+                }
+              },
+              {
+                "id": "workshop-proposal-notification",
+                "label": "联合 Workshop 提案录用通知",
+                "type": "notification",
+                "kind": "date",
+                "date": "2026-10-02",
+                "date_status": "confirmed",
+                "action_required": false,
+                "source": {
+                  "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
+                  "label": "EMNLP 2027 ACL Joint Workshop Announcement",
+                  "source_type": "official_announcement",
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               }
             ]
@@ -5659,11 +5875,17 @@
         "year": 2027,
         "website": "https://iclr.cc/Conferences/2027",
         "venue": {
-          "city": "TBD",
+          "city": "San Francisco",
           "country": "USA",
           "mode": "onsite"
         },
         "sources": [
+          {
+            "url": "https://iclr.cc/Conferences/2027",
+            "label": "ICLR 2027 Official Website",
+            "source_type": "official_announcement",
+            "verified_at": "2026-11-29T01:08:23Z"
+          },
           {
             "url": "https://iclr.cc/Conferences/2027/Dates",
             "label": "ICLR 2027 Dates and Deadlines",
@@ -7599,6 +7821,24 @@
             "label": "IJCAI 2027 AI, the Arts and Creativity CFP",
             "source_type": "official_cfp",
             "verified_at": "2026-11-27T01:01:56Z"
+          },
+          {
+            "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/",
+            "label": "IJCAI 2027 AI4Science CFP",
+            "source_type": "official_cfp",
+            "verified_at": "2026-11-29T01:08:23Z"
+          },
+          {
+            "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/",
+            "label": "IJCAI 2027 AI and Health CFP",
+            "source_type": "official_cfp",
+            "verified_at": "2026-11-29T01:08:23Z"
+          },
+          {
+            "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/",
+            "label": "IJCAI 2027 AI for Social Good CFP",
+            "source_type": "official_cfp",
+            "verified_at": "2026-11-29T01:08:23Z"
           }
         ],
         "tracks": [
@@ -7625,7 +7865,7 @@
               },
               {
                 "id": "paper",
-                "label": "论文截稿",
+                "label": "论文及作者信息截止",
                 "type": "paper_deadline",
                 "kind": "instant",
                 "at": "2027-01-11T23:59:00",
@@ -7676,7 +7916,7 @@
               },
               {
                 "id": "phase-one-notification",
-                "label": "摘要拒稿通知",
+                "label": "初筛拒稿通知",
                 "type": "notification",
                 "kind": "instant",
                 "at": "2027-02-25T23:59:00",
@@ -7928,6 +8168,228 @@
                 }
               }
             ]
+          },
+          {
+            "id": "ai4science",
+            "name": "AI4Science",
+            "milestones": [
+              {
+                "id": "ai4science-paper",
+                "label": "AI4Science 论文及作者信息截止",
+                "type": "paper_deadline",
+                "kind": "instant",
+                "at": "2027-01-11T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/",
+                  "label": "IJCAI 2027 AI4Science CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "ai4science-payment",
+                "label": "AI4Science 非主投论文缴费截止",
+                "type": "submission_fee_deadline",
+                "kind": "instant",
+                "at": "2027-01-18T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/",
+                  "label": "IJCAI 2027 AI4Science CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "ai4science-notification",
+                "label": "AI4Science 录用通知",
+                "type": "notification",
+                "kind": "instant",
+                "at": "2027-04-21T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": false,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/",
+                  "label": "IJCAI 2027 AI4Science CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "ai4science-camera-ready",
+                "label": "AI4Science Camera-ready 截止",
+                "type": "camera_ready_deadline",
+                "kind": "instant",
+                "at": "2027-05-21T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/",
+                  "label": "IJCAI 2027 AI4Science CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              }
+            ]
+          },
+          {
+            "id": "ai-and-health",
+            "name": "AI and Health",
+            "milestones": [
+              {
+                "id": "ai-and-health-paper",
+                "label": "AI 与健康 论文及作者信息截止",
+                "type": "paper_deadline",
+                "kind": "instant",
+                "at": "2027-01-11T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/",
+                  "label": "IJCAI 2027 AI and Health CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "ai-and-health-payment",
+                "label": "AI 与健康 非主投论文缴费截止",
+                "type": "submission_fee_deadline",
+                "kind": "instant",
+                "at": "2027-01-18T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/",
+                  "label": "IJCAI 2027 AI and Health CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "ai-and-health-notification",
+                "label": "AI 与健康 录用通知",
+                "type": "notification",
+                "kind": "instant",
+                "at": "2027-04-21T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": false,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/",
+                  "label": "IJCAI 2027 AI and Health CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "ai-and-health-camera-ready",
+                "label": "AI 与健康 Camera-ready 截止",
+                "type": "camera_ready_deadline",
+                "kind": "instant",
+                "at": "2027-05-24T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/",
+                  "label": "IJCAI 2027 AI and Health CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              }
+            ]
+          },
+          {
+            "id": "ai-for-social-good",
+            "name": "AI for Social Good",
+            "milestones": [
+              {
+                "id": "ai-for-social-good-paper",
+                "label": "AI 向善 论文及作者信息截止",
+                "type": "paper_deadline",
+                "kind": "instant",
+                "at": "2027-01-11T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/",
+                  "label": "IJCAI 2027 AI for Social Good CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "ai-for-social-good-payment",
+                "label": "AI 向善 非主投论文缴费截止",
+                "type": "submission_fee_deadline",
+                "kind": "instant",
+                "at": "2027-01-18T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/",
+                  "label": "IJCAI 2027 AI for Social Good CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "ai-for-social-good-notification",
+                "label": "AI 向善 录用通知",
+                "type": "notification",
+                "kind": "instant",
+                "at": "2027-04-21T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": false,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/",
+                  "label": "IJCAI 2027 AI for Social Good CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              },
+              {
+                "id": "ai-for-social-good-camera-ready",
+                "label": "AI 向善 Camera-ready 截止",
+                "type": "camera_ready_deadline",
+                "kind": "instant",
+                "at": "2027-05-28T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/",
+                  "label": "IJCAI 2027 AI for Social Good CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:08:23Z"
+                }
+              }
+            ]
           }
         ]
       }
@@ -7975,7 +8437,7 @@
             "url": "https://2027.naacl.org/calls/industry_track/",
             "label": "NAACL 2027 Industry Track CFP",
             "source_type": "official_cfp",
-            "verified_at": "2026-11-26T01:08:54Z"
+            "verified_at": "2026-11-29T01:09:24Z"
           },
           {
             "url": "https://2027.naacl.org/calls/system_demonstration/",
@@ -7994,6 +8456,12 @@
             "label": "NAACL 2027 Joint Tutorial CFP",
             "source_type": "official_cfp",
             "verified_at": "2026-11-27T01:01:56Z"
+          },
+          {
+            "url": "https://2027.naacl.org/calls/workshops/",
+            "label": "NAACL 2027 Call for Workshop Proposals",
+            "source_type": "official_cfp",
+            "verified_at": "2026-11-29T01:09:59Z"
           }
         ],
         "tracks": [
@@ -8136,6 +8604,40 @@
             "name": "Industry Track",
             "milestones": [
               {
+                "id": "industry-paper-original",
+                "label": "原产业轨论文截稿（已延期）",
+                "type": "paper_deadline",
+                "kind": "instant",
+                "at": "2026-10-31T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "superseded",
+                "action_required": false,
+                "source": {
+                  "url": "https://2027.naacl.org/calls/industry_track/",
+                  "label": "NAACL 2027 Industry Track CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:09:24Z"
+                }
+              },
+              {
+                "id": "industry-paper",
+                "label": "产业轨论文截稿",
+                "type": "paper_deadline",
+                "kind": "instant",
+                "at": "2026-11-13T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.naacl.org/calls/industry_track/",
+                  "label": "NAACL 2027 Industry Track CFP",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:09:24Z"
+                }
+              },
+              {
                 "id": "industry-rebuttal-open",
                 "label": "产业轨评审发布、Rebuttal 开始",
                 "type": "rebuttal_open",
@@ -8147,7 +8649,7 @@
                   "url": "https://2027.naacl.org/calls/industry_track/",
                   "label": "NAACL 2027 Industry Track CFP",
                   "source_type": "official_cfp",
-                  "verified_at": "2026-11-26T01:08:54Z"
+                  "verified_at": "2026-11-29T01:09:24Z"
                 }
               },
               {
@@ -8164,7 +8666,7 @@
                   "url": "https://2027.naacl.org/calls/industry_track/",
                   "label": "NAACL 2027 Industry Track CFP",
                   "source_type": "official_cfp",
-                  "verified_at": "2026-11-26T01:08:54Z"
+                  "verified_at": "2026-11-29T01:09:24Z"
                 }
               },
               {
@@ -8179,7 +8681,7 @@
                   "url": "https://2027.naacl.org/calls/industry_track/",
                   "label": "NAACL 2027 Industry Track CFP",
                   "source_type": "official_cfp",
-                  "verified_at": "2026-11-26T01:08:54Z"
+                  "verified_at": "2026-11-29T01:09:24Z"
                 }
               },
               {
@@ -8193,7 +8695,7 @@
                   "url": "https://2027.naacl.org/calls/industry_track/",
                   "label": "NAACL 2027 Industry Track CFP",
                   "source_type": "official_cfp",
-                  "verified_at": "2026-11-26T01:08:54Z"
+                  "verified_at": "2026-11-29T01:09:24Z"
                 }
               }
             ]
@@ -8325,6 +8827,44 @@
                   "label": "NAACL 2027 Joint Tutorial CFP",
                   "source_type": "official_cfp",
                   "verified_at": "2026-11-27T01:01:56Z"
+                }
+              }
+            ]
+          },
+          {
+            "id": "workshops",
+            "name": "Workshops",
+            "milestones": [
+              {
+                "id": "workshop-proposal",
+                "label": "联合 Workshop 提案截止",
+                "type": "paper_deadline",
+                "kind": "instant",
+                "at": "2026-09-04T23:59:00",
+                "timezone": "Etc/GMT+12",
+                "original_timezone": "AoE",
+                "date_status": "confirmed",
+                "action_required": true,
+                "source": {
+                  "url": "https://2027.naacl.org/calls/workshops/",
+                  "label": "NAACL 2027 Call for Workshop Proposals",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:09:59Z"
+                }
+              },
+              {
+                "id": "workshop-proposal-notification",
+                "label": "联合 Workshop 提案录用通知",
+                "type": "notification",
+                "kind": "date",
+                "date": "2026-10-02",
+                "date_status": "confirmed",
+                "action_required": false,
+                "source": {
+                  "url": "https://2027.naacl.org/calls/workshops/",
+                  "label": "NAACL 2027 Call for Workshop Proposals",
+                  "source_type": "official_cfp",
+                  "verified_at": "2026-11-29T01:09:59Z"
                 }
               }
             ]

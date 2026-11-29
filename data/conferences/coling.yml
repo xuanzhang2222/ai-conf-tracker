@@ -10,13 +10,14 @@ editions:
     website: https://2027.coling-iccl.org/
     venue: { city: Macau, country: China, mode: hybrid }
     sources:
-      - &dates { url: https://2027.coling-iccl.org/, label: COLING 2027 官方 Important Dates, source_type: official_dates, verified_at: 2026-09-16T01:01:46Z }
+      - &dates { url: https://2027.coling-iccl.org/, label: COLING 2027 官方 Important Dates, source_type: official_dates, verified_at: 2026-11-29T01:09:59Z }
       - &cfp { url: https://2027.coling-iccl.org/calls/main_conference_papers/, label: COLING 2027 Main Conference CFP, source_type: official_cfp, verified_at: 2026-09-16T01:01:46Z }
       - &industry-cfp { url: https://2027.coling-iccl.org/calls/industry_track/, label: COLING 2027 Industry Track CFP, source_type: official_cfp, verified_at: 2026-11-26T01:08:54Z }
       - &demo-cfp { url: https://2027.coling-iccl.org/calls/system_demonstrations/, label: COLING 2027 System Demonstrations CFP, source_type: official_cfp, verified_at: 2026-11-26T01:08:54Z }
       - { url: https://aclrollingreview.org/dates, label: ACL Rolling Review Dates and Venues, source_type: official_dates, verified_at: 2026-09-10T01:05:13Z }
       - { url: https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027, label: COLING 2027 Joint Workshop Call, source_type: official_announcement, verified_at: 2026-08-21T01:05:22Z }
       - &tutorials-cfp { url: https://2027.coling-iccl.org/calls/tutorials/, label: COLING 2027 Joint Tutorial CFP, source_type: official_cfp, verified_at: 2026-11-27T01:01:56Z }
+      - &workshops-cfp { url: https://2027.coling-iccl.org/calls/workshop_proposals/, label: COLING 2027 Call for Workshop Proposals, source_type: official_cfp, verified_at: 2026-11-29T01:09:59Z }
     tracks:
       - id: main
         name: Main Conference
@@ -51,3 +52,10 @@ editions:
           - { id: tutorials-proposal, label: 联合教程提案截止, type: paper_deadline, kind: instant, at: '2026-10-02T23:59:00', timezone: Etc/GMT+12, original_timezone: AoE, date_status: confirmed, action_required: true, source: *tutorials-cfp }
           - { id: tutorials-notification, label: 联合教程录用通知, type: notification, kind: date, date: 2026-11-25, date_status: confirmed, action_required: false, source: *tutorials-cfp }
           - { id: tutorials-start, label: COLING 教程日, type: workshop_start, kind: date, date: 2027-05-09, date_status: confirmed, action_required: false, source: *tutorials-cfp }
+      - id: workshops
+        name: Workshops
+        milestones:
+          - { id: workshop-proposal, label: 联合 Workshop 提案截止, type: paper_deadline, kind: instant, at: '2026-09-04T23:59:00', timezone: Etc/GMT+12, original_timezone: AoE, date_status: confirmed, action_required: true, source: *workshops-cfp }
+          - { id: workshop-proposal-notification, label: 联合 Workshop 提案录用通知, type: notification, kind: date, date: 2026-10-02, date_status: confirmed, action_required: false, source: *workshops-cfp }
+          - { id: workshop-start, label: Workshops 开始, type: workshop_start, kind: date, date: 2027-05-13, date_status: confirmed, action_required: false, source: *dates }
+          - { id: workshop-end, label: Workshops 结束, type: workshop_end, kind: date, date: 2027-05-14, date_status: confirmed, action_required: false, source: *dates }

@@ -59,22 +59,29 @@ URL:https://2027.naacl.org/
 DTSTART;VALUE=DATE:20270605
 END:VEVENT
 BEGIN:VEVENT
+UID:naacl-2027-industry-paper@ai-conf-tracker
+DTSTAMP:20261129T010924Z
+SUMMARY:NAACL 2027 · 产业轨论文截稿
+URL:https://2027.naacl.org/calls/industry_track/
+DTSTART:20261114T115900Z
+END:VEVENT
+BEGIN:VEVENT
 UID:naacl-2027-industry-rebuttal-open@ai-conf-tracker
-DTSTAMP:20261126T010854Z
+DTSTAMP:20261129T010924Z
 SUMMARY:NAACL 2027 · 产业轨评审发布、Rebuttal 开始
 URL:https://2027.naacl.org/calls/industry_track/
 DTSTART;VALUE=DATE:20270113
 END:VEVENT
 BEGIN:VEVENT
 UID:naacl-2027-industry-rebuttal@ai-conf-tracker
-DTSTAMP:20261126T010854Z
+DTSTAMP:20261129T010924Z
 SUMMARY:NAACL 2027 · 产业轨作者回复截止
 URL:https://2027.naacl.org/calls/industry_track/
 DTSTART:20270128T115900Z
 END:VEVENT
 BEGIN:VEVENT
 UID:naacl-2027-industry-notification@ai-conf-tracker
-DTSTAMP:20261126T010854Z
+DTSTAMP:20261129T010924Z
 SUMMARY:NAACL 2027 · 产业轨录用通知
 URL:https://2027.naacl.org/calls/industry_track/
 DTSTART;VALUE=DATE:20270224
@@ -127,5 +134,19 @@ DTSTAMP:20261127T010156Z
 SUMMARY:NAACL 2027 · 联合教程录用通知
 URL:https://2027.naacl.org/calls/tutorials/
 DTSTART;VALUE=DATE:20261125
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2027-workshop-proposal@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:NAACL 2027 · 联合 Workshop 提案截止
+URL:https://2027.naacl.org/calls/workshops/
+DTSTART:20260905T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2027-workshop-proposal-notification@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:NAACL 2027 · 联合 Workshop 提案录用通知
+URL:https://2027.naacl.org/calls/workshops/
+DTSTART;VALUE=DATE:20261002
 END:VEVENT
 END:VCALENDAR

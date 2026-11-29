@@ -774,6 +774,20 @@ URL:https://2027.aclweb.org/calls/main/
 DTSTART;VALUE=DATE:20270822
 END:VEVENT
 BEGIN:VEVENT
+UID:acl-2027-workshop-proposal@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:ACL 2027 · 联合 Workshop 提案截止
+URL:https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027
+DTSTART:20260905T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:acl-2027-workshop-proposal-notification@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:ACL 2027 · 联合 Workshop 提案录用通知
+URL:https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027
+DTSTART;VALUE=DATE:20261002
+END:VEVENT
+BEGIN:VEVENT
 UID:acmmm-2026-abstract@ai-conf-tracker
 DTSTAMP:20261020T010336Z
 SUMMARY:ACM MM 2026 · Contribution 注册截止
@@ -908,14 +922,14 @@ DTSTART;VALUE=DATE:20270210
 END:VEVENT
 BEGIN:VEVENT
 UID:coling-2027-conference-start@ai-conf-tracker
-DTSTAMP:20260916T010146Z
+DTSTAMP:20261129T010959Z
 SUMMARY:COLING 2027 · 会议开始
 URL:https://2027.coling-iccl.org/
 DTSTART;VALUE=DATE:20270509
 END:VEVENT
 BEGIN:VEVENT
 UID:coling-2027-conference-end@ai-conf-tracker
-DTSTAMP:20260916T010146Z
+DTSTAMP:20261129T010959Z
 SUMMARY:COLING 2027 · 会议结束
 URL:https://2027.coling-iccl.org/
 DTSTART;VALUE=DATE:20270514
@@ -998,6 +1012,34 @@ URL:https://2027.coling-iccl.org/calls/tutorials/
 DTSTART;VALUE=DATE:20270509
 END:VEVENT
 BEGIN:VEVENT
+UID:coling-2027-workshop-proposal@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:COLING 2027 · 联合 Workshop 提案截止
+URL:https://2027.coling-iccl.org/calls/workshop_proposals/
+DTSTART:20260905T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:coling-2027-workshop-proposal-notification@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:COLING 2027 · 联合 Workshop 提案录用通知
+URL:https://2027.coling-iccl.org/calls/workshop_proposals/
+DTSTART;VALUE=DATE:20261002
+END:VEVENT
+BEGIN:VEVENT
+UID:coling-2027-workshop-start@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:COLING 2027 · Workshops 开始
+URL:https://2027.coling-iccl.org/
+DTSTART;VALUE=DATE:20270513
+END:VEVENT
+BEGIN:VEVENT
+UID:coling-2027-workshop-end@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:COLING 2027 · Workshops 结束
+URL:https://2027.coling-iccl.org/
+DTSTART;VALUE=DATE:20270514
+END:VEVENT
+BEGIN:VEVENT
 UID:cvpr-2027-abstract@ai-conf-tracker
 DTSTAMP:20261026T010428Z
 SUMMARY:CVPR 2027 · 论文注册截止
@@ -1048,63 +1090,91 @@ DTSTART;VALUE=DATE:20270225
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027-conference-start@ai-conf-tracker
-DTSTAMP:20261128T010908Z
+DTSTAMP:20261129T010823Z
 SUMMARY:CVPR 2027 · 会议开始
 URL:https://cvpr.thecvf.com/Conferences/2027/Dates
 DTSTART;VALUE=DATE:20270620
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027-main-program-start@ai-conf-tracker
-DTSTAMP:20261128T010908Z
+DTSTAMP:20261129T010823Z
 SUMMARY:CVPR 2027 · 主会开始
 URL:https://cvpr.thecvf.com/Conferences/2027/Dates
 DTSTART;VALUE=DATE:20270622
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027-conference-end@ai-conf-tracker
-DTSTAMP:20261128T010908Z
+DTSTAMP:20261129T010823Z
 SUMMARY:CVPR 2027 · 会议结束
 URL:https://cvpr.thecvf.com/Conferences/2027/Dates
 DTSTART;VALUE=DATE:20270624
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027-workshop-proposal@ai-conf-tracker
-DTSTAMP:20261128T010908Z
+DTSTAMP:20261129T010823Z
 SUMMARY:CVPR 2027 · Workshop 提案截止
 URL:https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops
 DTSTART;VALUE=DATE:20261104
 END:VEVENT
 BEGIN:VEVENT
+UID:cvpr-2027-workshop-proposal-notification@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:CVPR 2027 · Workshop 提案结果通知
+URL:https://cvpr.thecvf.com/Conferences/2027/Dates
+DTSTART:20261223T020000Z
+END:VEVENT
+BEGIN:VEVENT
+UID:cvpr-2027-workshop-large-audience-notice@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:CVPR 2027 · Workshop 大型场次报备截止（预计逾 300 人）
+URL:https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops
+DTSTART;VALUE=DATE:20270401
+END:VEVENT
+BEGIN:VEVENT
 UID:cvpr-2027-workshop-program-abstract@ai-conf-tracker
-DTSTAMP:20261128T010908Z
+DTSTAMP:20261129T010823Z
 SUMMARY:CVPR 2027 · Workshop 日程指南摘要提交截止（组织者）
 URL:https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops
 DTSTART;VALUE=DATE:20270507
 END:VEVENT
 BEGIN:VEVENT
+UID:cvpr-2027-workshop-poster-board-request@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:CVPR 2027 · Workshop 海报板申请截止（组织者）
+URL:https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops
+DTSTART;VALUE=DATE:20270520
+END:VEVENT
+BEGIN:VEVENT
+UID:cvpr-2027-workshop-special-room-request@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:CVPR 2027 · Workshop 特殊会场申请截止（组织者）
+URL:https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops
+DTSTART;VALUE=DATE:20270520
+END:VEVENT
+BEGIN:VEVENT
 UID:cvpr-2027-workshop-tutorial-start@ai-conf-tracker
-DTSTAMP:20261128T010908Z
+DTSTAMP:20261129T010823Z
 SUMMARY:CVPR 2027 · Workshops／教程开始
 URL:https://cvpr.thecvf.com/Conferences/2027/Dates
 DTSTART;VALUE=DATE:20270620
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027-workshop-tutorial-end@ai-conf-tracker
-DTSTAMP:20261128T010908Z
+DTSTAMP:20261129T010823Z
 SUMMARY:CVPR 2027 · Workshops／教程结束
 URL:https://cvpr.thecvf.com/Conferences/2027/Dates
 DTSTART;VALUE=DATE:20270621
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027-workshop-author-metadata@ai-conf-tracker
-DTSTAMP:20261128T010908Z
+DTSTAMP:20261129T010823Z
 SUMMARY:CVPR 2027 · Workshop 存档论文作者信息提交截止
 URL:https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops
 DTSTART;VALUE=DATE:20270329
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027-workshop-camera-ready@ai-conf-tracker
-DTSTAMP:20261128T010908Z
+DTSTAMP:20261129T010823Z
 SUMMARY:CVPR 2027 · Workshop 存档论文 Camera-ready 截止
 URL:https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops
 DTSTART;VALUE=DATE:20270423
@@ -1375,6 +1445,20 @@ DTSTAMP:20260803T040000Z
 SUMMARY:EMNLP 2026 · 会议结束
 URL:https://2026.emnlp.org/
 DTSTART;VALUE=DATE:20261029
+END:VEVENT
+BEGIN:VEVENT
+UID:emnlp-2027-workshop-proposal@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:EMNLP 2027 · 联合 Workshop 提案截止
+URL:https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027
+DTSTART:20260905T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:emnlp-2027-workshop-proposal-notification@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:EMNLP 2027 · 联合 Workshop 提案录用通知
+URL:https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027
+DTSTART;VALUE=DATE:20261002
 END:VEVENT
 BEGIN:VEVENT
 UID:iccv-2027-conference-start@ai-conf-tracker
@@ -1876,7 +1960,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-paper@ai-conf-tracker
 DTSTAMP:20261026T010428Z
-SUMMARY:IJCAI 2027 · 论文截稿
+SUMMARY:IJCAI 2027 · 论文及作者信息截止
 URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/
 DTSTART:20270112T115900Z
 END:VEVENT
@@ -1897,7 +1981,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ijcai-2027-phase-one-notification@ai-conf-tracker
 DTSTAMP:20261026T010428Z
-SUMMARY:IJCAI 2027 · 摘要拒稿通知
+SUMMARY:IJCAI 2027 · 初筛拒稿通知
 URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/
 DTSTART:20270226T115900Z
 END:VEVENT
@@ -1986,6 +2070,90 @@ URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-arts-and-creativity/
 DTSTART:20270602T115900Z
 END:VEVENT
 BEGIN:VEVENT
+UID:ijcai-2027-ai4science-paper@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI4Science 论文及作者信息截止
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/
+DTSTART:20270112T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai4science-payment@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI4Science 非主投论文缴费截止
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/
+DTSTART:20270119T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai4science-notification@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI4Science 录用通知
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/
+DTSTART:20270422T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai4science-camera-ready@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI4Science Camera-ready 截止
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/
+DTSTART:20270522T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai-and-health-paper@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI 与健康 论文及作者信息截止
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/
+DTSTART:20270112T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai-and-health-payment@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI 与健康 非主投论文缴费截止
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/
+DTSTART:20270119T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai-and-health-notification@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI 与健康 录用通知
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/
+DTSTART:20270422T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai-and-health-camera-ready@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI 与健康 Camera-ready 截止
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/
+DTSTART:20270525T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai-for-social-good-paper@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI 向善 论文及作者信息截止
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/
+DTSTART:20270112T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai-for-social-good-payment@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI 向善 非主投论文缴费截止
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/
+DTSTART:20270119T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai-for-social-good-notification@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI 向善 录用通知
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/
+DTSTART:20270422T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ijcai-2027-ai-for-social-good-camera-ready@ai-conf-tracker
+DTSTAMP:20261129T010823Z
+SUMMARY:IJCAI 2027 · AI 向善 Camera-ready 截止
+URL:https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/
+DTSTART:20270529T115900Z
+END:VEVENT
+BEGIN:VEVENT
 UID:naacl-2027-arr-paper@ai-conf-tracker
 DTSTAMP:20260922T010242Z
 SUMMARY:NAACL 2027 · ARR 投稿截止
@@ -2042,22 +2210,29 @@ URL:https://2027.naacl.org/
 DTSTART;VALUE=DATE:20270605
 END:VEVENT
 BEGIN:VEVENT
+UID:naacl-2027-industry-paper@ai-conf-tracker
+DTSTAMP:20261129T010924Z
+SUMMARY:NAACL 2027 · 产业轨论文截稿
+URL:https://2027.naacl.org/calls/industry_track/
+DTSTART:20261114T115900Z
+END:VEVENT
+BEGIN:VEVENT
 UID:naacl-2027-industry-rebuttal-open@ai-conf-tracker
-DTSTAMP:20261126T010854Z
+DTSTAMP:20261129T010924Z
 SUMMARY:NAACL 2027 · 产业轨评审发布、Rebuttal 开始
 URL:https://2027.naacl.org/calls/industry_track/
 DTSTART;VALUE=DATE:20270113
 END:VEVENT
 BEGIN:VEVENT
 UID:naacl-2027-industry-rebuttal@ai-conf-tracker
-DTSTAMP:20261126T010854Z
+DTSTAMP:20261129T010924Z
 SUMMARY:NAACL 2027 · 产业轨作者回复截止
 URL:https://2027.naacl.org/calls/industry_track/
 DTSTART:20270128T115900Z
 END:VEVENT
 BEGIN:VEVENT
 UID:naacl-2027-industry-notification@ai-conf-tracker
-DTSTAMP:20261126T010854Z
+DTSTAMP:20261129T010924Z
 SUMMARY:NAACL 2027 · 产业轨录用通知
 URL:https://2027.naacl.org/calls/industry_track/
 DTSTART;VALUE=DATE:20270224
@@ -2110,6 +2285,20 @@ DTSTAMP:20261127T010156Z
 SUMMARY:NAACL 2027 · 联合教程录用通知
 URL:https://2027.naacl.org/calls/tutorials/
 DTSTART;VALUE=DATE:20261125
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2027-workshop-proposal@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:NAACL 2027 · 联合 Workshop 提案截止
+URL:https://2027.naacl.org/calls/workshops/
+DTSTART:20260905T115900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:naacl-2027-workshop-proposal-notification@ai-conf-tracker
+DTSTAMP:20261129T010959Z
+SUMMARY:NAACL 2027 · 联合 Workshop 提案录用通知
+URL:https://2027.naacl.org/calls/workshops/
+DTSTART;VALUE=DATE:20261002
 END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2026-abstract@ai-conf-tracker
