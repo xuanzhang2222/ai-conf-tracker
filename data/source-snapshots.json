@@ -1,183 +1,183 @@
 {
   "https://aaai.org/conference/aaai/aaai-27/": {
-    "hash": "12748b09572c1eea8357d08a3221c995fc9f90fb2634e6ca6edfde701fed18d1",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "hash": "7127b51156fc5a33787f2926a5ca7bfdd441e5788b5d6ba54ce393cc84e6f3d0",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aaai",
     "conference": "AAAI 2027",
     "label": "AAAI-27 官方作者日程",
-    "content_bytes": 195770
+    "content_bytes": 195987
   },
   "https://aaai.org/conference/aaai/aaai-27/aisi-call/": {
-    "hash": "d82f6d04e2fe59147ca1ccab7c7928e821b3f32cfb5d719ccef323b6795e92c1",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "hash": "c99834ac435f4f5d6a32d0b3b746f995547891aacfa370dedb9229848ddea154",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aaai",
     "conference": "AAAI 2027",
     "label": "AAAI-27 AI for Social Impact CFP",
-    "content_bytes": 204907
-  },
-  "https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/": {
-    "hash": "3ed143616be9e4c62f4d00a1e59de725349e4bdf0d7094e02fea9a750fc95230",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "aaai",
-    "conference": "AAAI 2027",
-    "label": "AAAI-27 官方注册信息",
-    "content_bytes": 244310
-  },
-  "https://aaai.org/conference/aaai/aaai-27/aia-call/": {
-    "hash": "3805da7b3f6017c1ea90ae5cd7b1ad729fa9ac1e1365c7b747dd3ae4ae065da7",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "aaai",
-    "conference": "AAAI 2027",
-    "label": "AAAI-27 AI Alignment CFP",
-    "content_bytes": 202904
+    "content_bytes": 205124
   },
   "https://aaai.org/conference/aaai/aaai-27/paper-publication-and-conference-attendance/": {
-    "hash": "e585ccb6d56805e38276c180fd828d14eb6a79311a82ee95d2ee300e46124d0f",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "hash": "a50f44e4da55de022b1c6728e1a9454cb9036ff5c40a9aab89b8b9449b92ffe2",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aaai",
     "conference": "AAAI 2027",
     "label": "AAAI-27 主赛道出版与参会要求",
-    "content_bytes": 195283
+    "content_bytes": 195500
   },
-  "https://aaai.org/conference/aaai/aaai-27/thirty-second-aaai-sigai-doctoral-consortium-call-for-proposals/": {
-    "hash": "889259c27b06b48b7afa659eb2a7dc16920d1890268ad5c3a5ac89698197677c",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://aaai.org/conference/aaai/aaai-27/aia-call/": {
+    "hash": "a342695bc7b78dc6677e3cb8c4b43c3418d991d67cd853cc0c527e554cf97107",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aaai",
     "conference": "AAAI 2027",
-    "label": "AAAI-27 Doctoral Consortium CFP",
-    "content_bytes": 203561
+    "label": "AAAI-27 AI Alignment CFP",
+    "content_bytes": 203121
   },
-  "https://aaai.org/conference/aaai/aaai-27/student-abstract-and-poster-program-call-for-proposals/": {
-    "hash": "2a28668dc6afd6d369d234a47b9f20ee6f3c0617f8b2c89d58aa4486e6c7743e",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/": {
+    "hash": "cdce7403cfb65b18d411f72a26c5d72f55f435197619666360fb5d126963a9dd",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aaai",
     "conference": "AAAI 2027",
-    "label": "AAAI-27 Student Abstract and Poster CFP",
-    "content_bytes": 204212
-  },
-  "https://aaai.org/conference/aaai/aaai-27/senior-member-presentation-track-call-for-proposals/": {
-    "hash": "01deb8758db54363bd93ab70bc858dea03d567c6698268e6b6e5e3671cf4f76c",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "aaai",
-    "conference": "AAAI 2027",
-    "label": "AAAI-27 Senior Member Presentation CFP",
-    "content_bytes": 204611
+    "label": "AAAI-27 官方注册信息",
+    "content_bytes": 244527
   },
   "https://aaai.org/conference/aaai/aaai-27/demonstration-call/": {
-    "hash": "6e919de8c30623fa076f8ed3af8f96afc97376940a39ce854567769609efd7f7",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "hash": "2686a053b24bd2ccaa9ec20dc4fb130d2cf48fb48a2d5833275c2a9d9836eba5",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aaai",
     "conference": "AAAI 2027",
     "label": "AAAI-27 Demonstration CFP",
-    "content_bytes": 201948
+    "content_bytes": 202165
+  },
+  "https://aaai.org/conference/aaai/aaai-27/senior-member-presentation-track-call-for-proposals/": {
+    "hash": "e905ca9b52483035484e4292ef73f80ee5b899b75b3d86e3dd78d6d6fefd2658",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "aaai",
+    "conference": "AAAI 2027",
+    "label": "AAAI-27 Senior Member Presentation CFP",
+    "content_bytes": 204828
+  },
+  "https://aaai.org/conference/aaai/aaai-27/thirty-second-aaai-sigai-doctoral-consortium-call-for-proposals/": {
+    "hash": "000d071a51e6086c51455e884e986a1e8b86c0f1a961864a9afdc5e4db216504",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "aaai",
+    "conference": "AAAI 2027",
+    "label": "AAAI-27 Doctoral Consortium CFP",
+    "content_bytes": 203778
+  },
+  "https://aaai.org/conference/aaai/aaai-27/student-abstract-and-poster-program-call-for-proposals/": {
+    "hash": "16bf4eaa6baffa3d24214653e522596c3001bcc2fbc0a523edcada386e0623ae",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "aaai",
+    "conference": "AAAI 2027",
+    "label": "AAAI-27 Student Abstract and Poster CFP",
+    "content_bytes": 204429
   },
   "https://aaai.org/conference/aaai/aaai-27/new-faculty-highlights-call-for-proposals/": {
-    "hash": "b43d7b049735d8b9f940bc86b86de6ace158be5d0e3d80ab1f1187005ec0ea81",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "hash": "979566a3129d8a6870de427a03c170ff3508289b3310daf56a5cc12cb0c6aa04",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aaai",
     "conference": "AAAI 2027",
     "label": "AAAI-27 New Faculty Highlights CFP",
-    "content_bytes": 197286
-  },
-  "https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/": {
-    "hash": "5adce02fac280b0b9035117b0b1737b65c97135b8af24aa12ccfbc13b8170d95",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "aaai",
-    "conference": "AAAI 2027",
-    "label": "AAAI-27 Tutorial and Lab Program",
-    "content_bytes": 208151
-  },
-  "https://aaai.org/conference/aaai/aaai-27/workshop-program/": {
-    "hash": "a08fbb53b0c67f50af86f4fc6f843685363758259f6f473a6c1e7f741b413110",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "aaai",
-    "conference": "AAAI 2027",
-    "label": "AAAI-27 Workshop Program",
-    "content_bytes": 207432
-  },
-  "https://aaai.org/conference/aaai/aaai-27/workshops-call/": {
-    "hash": "b1564e8fafaab44e36e99e588e62dd439b8f9e2ddfb650221763acb9a9ee2e5f",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "aaai",
-    "conference": "AAAI 2027",
-    "label": "AAAI-27 Workshop CFP",
-    "content_bytes": 201011
+    "content_bytes": 197503
   },
   "https://aaai.org/conference/aaai/aaai-27/bridge-program-call-for-proposals/": {
-    "hash": "12af28ecfdfabc6943e7091c99415da5f513914c4a9ca92e4ea0c1932c0fc6d2",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "hash": "f5ce0e77781791ba688b91d304691c9cca0773e3ca2c713d1d2239e547ff9c6f",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aaai",
     "conference": "AAAI 2027",
     "label": "AAAI-27 Bridge Program CFP",
-    "content_bytes": 206992
+    "content_bytes": 207209
+  },
+  "https://aaai.org/conference/aaai/aaai-27/workshop-program/": {
+    "hash": "1db3a5e93ae9fc21212684d365f7be3641bd0ab0f16c3596bfd7d6c2fff61bb4",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "aaai",
+    "conference": "AAAI 2027",
+    "label": "AAAI-27 Workshop Program",
+    "content_bytes": 207649
+  },
+  "https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/": {
+    "hash": "777da66f80b1017c8b5dedff114facff394ec8c84605fc5e271a55519b8a1b8c",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "aaai",
+    "conference": "AAAI 2027",
+    "label": "AAAI-27 Tutorial and Lab Program",
+    "content_bytes": 208368
+  },
+  "https://aaai.org/conference/aaai/aaai-27/workshops-call/": {
+    "hash": "9beac5a66085d20c838e750de3a2112e0ef3576ace735e0fcd078982bf02d739",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "aaai",
+    "conference": "AAAI 2027",
+    "label": "AAAI-27 Workshop CFP",
+    "content_bytes": 201228
   },
   "https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum-call-for-proposal/": {
-    "hash": "cc44f867993b6034c565715f556231e4432d0b9c68bdb7196f1a8333127371e1",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "hash": "964261af3a66986f682f968fa4a7e4d052f07f4eb2c9cceb14c6d8158f14f25c",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aaai",
     "conference": "AAAI 2027",
     "label": "AAAI-27 Tutorial and Lab CFP",
-    "content_bytes": 203965
-  },
-  "https://warwick.ac.uk/fac/sci/dcs/aamas2027/": {
-    "hash": "6d46855318eb14d9af38e6e4772d26c7fe1545baf30710befff0f5869da9d2e9",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "aamas",
-    "conference": "AAMAS 2027",
-    "label": "AAMAS 2027 Official Website",
-    "content_bytes": 40306
-  },
-  "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-tutorials/": {
-    "hash": "846a87679a4797cc8e3b2c29723a967bab34869e5ea7113577af536391728991",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "aamas",
-    "conference": "AAMAS 2027",
-    "label": "AAMAS 2027 Tutorial CFP",
-    "content_bytes": 42713
+    "content_bytes": 204182
   },
   "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-blue-sky-ideas/": {
     "hash": "25b1bc81a09d0ed5f02aba2baa08190262b4436c9b6080cea238c88d277b30a3",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aamas",
     "conference": "AAMAS 2027",
     "label": "AAMAS 2027 Blue Sky Ideas CFP",
     "content_bytes": 42975
   },
-  "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-workshops/": {
-    "hash": "7132afd4d152774e68764ad599e682bb9b7106303456ec25d8b77b6d913b1908",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "aamas",
-    "conference": "AAMAS 2027",
-    "label": "AAMAS 2027 Workshop CFP",
-    "content_bytes": 45678
-  },
   "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-main-track/": {
     "hash": "9ebff887d17a430db4242a63cef46d60b1985b9ab7bb755f1c19e1415e62bc7a",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aamas",
     "conference": "AAMAS 2027",
     "label": "AAMAS 2027 Main Track CFP",
     "content_bytes": 77122
   },
+  "https://warwick.ac.uk/fac/sci/dcs/aamas2027/": {
+    "hash": "6d46855318eb14d9af38e6e4772d26c7fe1545baf30710befff0f5869da9d2e9",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "aamas",
+    "conference": "AAMAS 2027",
+    "label": "AAMAS 2027 Official Website",
+    "content_bytes": 40306
+  },
+  "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-workshops/": {
+    "hash": "7132afd4d152774e68764ad599e682bb9b7106303456ec25d8b77b6d913b1908",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "aamas",
+    "conference": "AAMAS 2027",
+    "label": "AAMAS 2027 Workshop CFP",
+    "content_bytes": 45678
+  },
+  "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-tutorials/": {
+    "hash": "846a87679a4797cc8e3b2c29723a967bab34869e5ea7113577af536391728991",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "aamas",
+    "conference": "AAMAS 2027",
+    "label": "AAMAS 2027 Tutorial CFP",
+    "content_bytes": 42713
+  },
   "https://2027.aclweb.org/": {
     "hash": "262e798867509e8577ef726abb79fc305f43026a0a9a450794ca55d24f0d1e80",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "acl",
     "conference": "ACL 2027",
     "label": "ACL 2027 官方 Important Dates",
     "content_bytes": 11071
   },
-  "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-victor-doctoral-consortium/": {
-    "hash": "46622f61e558b1817474d2f0b68a7845ed0292df0cabf12cad5e65c182e4d9ef",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-aaai-fast-track/": {
+    "hash": "18813cab72bb569d384b622c4187f4a5108b43cd0419ebf3b2d3335a2db5f172",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aamas",
     "conference": "AAMAS 2027",
-    "label": "AAMAS 2027 Doctoral Consortium CFP",
-    "content_bytes": 40685
+    "label": "AAMAS 2027 AAAI Fast Track CFP",
+    "content_bytes": 39388
   },
   "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-demonstrations/": {
     "hash": "2830aa08cd4c3c5faa78a076f56710016fc559a59ad219e89d7db62604c9dcc0",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aamas",
     "conference": "AAMAS 2027",
     "label": "AAMAS 2027 Demonstrations CFP",
@@ -185,79 +185,79 @@
   },
   "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-competition/": {
     "hash": "7d7649b0046bdceaefb3d0965b5acaf6f5d7e0646f9c067093aabc53d5951310",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aamas",
     "conference": "AAMAS 2027",
     "label": "AAMAS 2027 Competition CFP",
     "content_bytes": 43312
   },
-  "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-aaai-fast-track/": {
-    "hash": "18813cab72bb569d384b622c4187f4a5108b43cd0419ebf3b2d3335a2db5f172",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-victor-doctoral-consortium/": {
+    "hash": "46622f61e558b1817474d2f0b68a7845ed0292df0cabf12cad5e65c182e4d9ef",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "aamas",
     "conference": "AAMAS 2027",
-    "label": "AAMAS 2027 AAAI Fast Track CFP",
-    "content_bytes": 39388
-  },
-  "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027": {
-    "hash": "efb54a5151d983adae236899352c2986ceca463f9426071ae18bb564af36c8cb",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "acl",
-    "conference": "ACL 2027",
-    "label": "ACL 2027 Joint Workshop Call",
-    "content_bytes": 34835
+    "label": "AAMAS 2027 Doctoral Consortium CFP",
+    "content_bytes": 40685
   },
   "https://2027.aclweb.org/calls/main/": {
     "hash": "d828badd66549d2a47fd01e839c6e01e93a13996f7bf1f885efe0279dac90b94",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "acl",
     "conference": "ACL 2027",
     "label": "ACL 2027 Main Conference CFP",
     "content_bytes": 25803
   },
-  "https://2026.acmmm.org/site/important-dates.html": {
-    "hash": "f71fb029bd5553ea9e092fcee7c327e6f592789db0cb9169a7c1e62cccb435ac",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "acmmm",
-    "conference": "ACM MM 2026",
-    "label": "ACM MM 2026 Important Dates",
-    "content_bytes": 8755
+  "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027": {
+    "hash": "0cd95a5e6646536d3f7e4a2e04f7ffc4cbd0fcf7abac0c20fbc69cf80813e4b7",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "acl",
+    "conference": "ACL 2027",
+    "label": "ACL 2027 Joint Workshop Call",
+    "content_bytes": 34874
   },
   "https://2026.acmmm.org/site/registration.html": {
     "hash": "5b177feda2b27ca0506589349f556aeeb4fee74e9e7c9acec88a08bf320c5a6c",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "acmmm",
     "conference": "ACM MM 2026",
     "label": "ACM MM 2026 Registration Information",
     "content_bytes": 12743
   },
+  "https://2026.acmmm.org/site/important-dates.html": {
+    "hash": "f71fb029bd5553ea9e092fcee7c327e6f592789db0cb9169a7c1e62cccb435ac",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "acmmm",
+    "conference": "ACM MM 2026",
+    "label": "ACM MM 2026 Important Dates",
+    "content_bytes": 8755
+  },
   "https://2026.acmmm.org/site/call-emerging-world-symposium.html": {
     "hash": "894647a491ad99f9311290a47715ecbcaea46a74b41cba2f75c6f86272b08c5b",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "acmmm",
     "conference": "ACM MM 2026",
     "label": "ACM MM 2026 Emerging World Symposium Call",
     "content_bytes": 11470
   },
-  "https://2027.coling-iccl.org/": {
-    "hash": "da24757162835b7c46cc8ffffde15d8bebf2bf5c30239d2a6d9ee9435aea4709",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "coling",
-    "conference": "COLING 2027",
-    "label": "COLING 2027 官方 Important Dates",
-    "content_bytes": 12481
-  },
   "https://2027.coling-iccl.org/calls/main_conference_papers/": {
     "hash": "fa67d589276f1ef0d4fc50e69bbdb8e5975283f956ce7087a093c219eb55dbad",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "coling",
     "conference": "COLING 2027",
     "label": "COLING 2027 Main Conference CFP",
     "content_bytes": 17672
   },
+  "https://2027.coling-iccl.org/": {
+    "hash": "da24757162835b7c46cc8ffffde15d8bebf2bf5c30239d2a6d9ee9435aea4709",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "coling",
+    "conference": "COLING 2027",
+    "label": "COLING 2027 官方 Important Dates",
+    "content_bytes": 12481
+  },
   "https://2027.coling-iccl.org/calls/industry_track/": {
     "hash": "6cd4675f845bae655cfb75c3534807c29ba5dc1c74b7c3eafc9f0041c75ac5b9",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "coling",
     "conference": "COLING 2027",
     "label": "COLING 2027 Industry Track CFP",
@@ -265,7 +265,7 @@
   },
   "https://acmmm.hosting2.acm.org/": {
     "hash": "2c64039bcae43260a8c5f80bda91d92db2ee8c6a12c1bc9150cb0f54167da46f",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "acmmm",
     "conference": "ACM MM 2028",
     "label": "ACM Multimedia Steering Committee Official Website",
@@ -273,15 +273,23 @@
   },
   "https://2027.acmmm.org/": {
     "hash": "12a7594ce7ffaaf5df90ed10106a21818144117af785d2456dec1d11ec1374e2",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "acmmm",
     "conference": "ACM MM 2027",
     "label": "ACM Multimedia 2027 Official Website",
     "content_bytes": 895588
   },
+  "https://2027.coling-iccl.org/calls/workshop_proposals/": {
+    "hash": "1d3223aa9c0485e64585bd4cfba59ae11af13847b7213753e1e1b9a3a06a4fa3",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "coling",
+    "conference": "COLING 2027",
+    "label": "COLING 2027 Call for Workshop Proposals",
+    "content_bytes": 23651
+  },
   "https://2027.coling-iccl.org/calls/tutorials/": {
     "hash": "885d396124d9961511e14ab07f3b9e35589a548f84b6603ef0336262d918c59e",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "coling",
     "conference": "COLING 2027",
     "label": "COLING 2027 Joint Tutorial CFP",
@@ -289,7 +297,7 @@
   },
   "https://2027.coling-iccl.org/calls/system_demonstrations/": {
     "hash": "5cb8209160fb18c80c6f73aafb375aad0c24666a6cd823164997cca99ec5ebae",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "coling",
     "conference": "COLING 2027",
     "label": "COLING 2027 System Demonstrations CFP",
@@ -297,47 +305,39 @@
   },
   "https://aclrollingreview.org/dates": {
     "hash": "07f56d47d9cce79aa17b726532f37d781f76ad98764a78b6a40c06f90b581e6f",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "coling",
     "conference": "COLING 2027",
     "label": "ACL Rolling Review Dates and Venues",
     "content_bytes": 15865
   },
-  "https://2027.coling-iccl.org/calls/workshop_proposals/": {
-    "hash": "1d3223aa9c0485e64585bd4cfba59ae11af13847b7213753e1e1b9a3a06a4fa3",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "coling",
-    "conference": "COLING 2027",
-    "label": "COLING 2027 Call for Workshop Proposals",
-    "content_bytes": 23651
-  },
   "https://cvpr.thecvf.com/Conferences/2027/Dates": {
     "hash": "c8b3eeab35e7c81af63ae333057d082d42a158c3d00b773fe5385af33b88feb0",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "cvpr",
     "conference": "CVPR 2027",
     "label": "CVPR 2027 Dates and Deadlines",
-    "content_bytes": 75501
+    "content_bytes": 75541
   },
   "https://cvpr.thecvf.com/Conferences/2027/CallForPapers": {
     "hash": "0ebe1a5a4d579901e42241764a226061d40c1106aaf87ec45b25baf5ebb39792",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "cvpr",
     "conference": "CVPR 2027",
     "label": "CVPR 2027 Call for Papers",
-    "content_bytes": 42867
+    "content_bytes": 42907
   },
   "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops": {
     "hash": "7df95c30fc30adaad2e7c66e7f189e2fc898b44179bb4ffcc2598f417ef2c2ab",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "cvpr",
     "conference": "CVPR 2027",
     "label": "CVPR 2027 Call for Workshops",
-    "content_bytes": 52108
+    "content_bytes": 52148
   },
   "https://www.thecvf.com/?p=137": {
     "hash": "c1284ce2e228a7e510919d0ee6d915864695e469d12bd4e8644aedaf17abed67",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "cvpr",
     "conference": "CVPR 2027",
     "label": "CVF Upcoming Conferences",
@@ -345,7 +345,7 @@
   },
   "https://ecai2027.org/": {
     "hash": "247a843869c29967984bef22c9dd420dc30c4b6d53cbb6cf61a9940f05a19b41",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "ecai",
     "conference": "ECAI 2027",
     "label": "ECAI 2027 Official Website",
@@ -353,47 +353,47 @@
   },
   "https://www.thecvf.com/?page_id=100": {
     "hash": "a0a24d42f51caa9886f5a76227760a5739756a0a19bbb2a9a7ea912f9ad340d4",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "cvpr",
     "conference": "CVPR 2028",
     "label": "CVF Official Conference List",
     "content_bytes": 51362
   },
-  "https://eccv.ecva.net/Conferences/2026/Registration": {
-    "hash": "061eb5490056dd517d22a299fe740fb4d96248be1928ef24601f3eb9feb1b225",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "eccv",
-    "conference": "ECCV 2026",
-    "label": "ECCV 2026 Registration Information",
-    "content_bytes": 50860
-  },
   "https://2026.emnlp.org/": {
     "hash": "207a7c714009da5500a14dc4ab6cc940714fb813d890724e946a0a43f3160d97",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "emnlp",
     "conference": "EMNLP 2026",
     "label": "EMNLP 2026 官方 Important Dates",
     "content_bytes": 13045
   },
-  "https://eccv.ecva.net/Conferences/2026/Dates": {
-    "hash": "4d3bcbb602c0a4210e54dab0ca72e9d84be5564635b95fabc7fda36084e57676",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://eccv.ecva.net/Conferences/2026/Registration": {
+    "hash": "061eb5490056dd517d22a299fe740fb4d96248be1928ef24601f3eb9feb1b225",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "eccv",
     "conference": "ECCV 2026",
-    "label": "ECCV 2026 Dates and Deadlines",
-    "content_bytes": 61032
+    "label": "ECCV 2026 Registration Information",
+    "content_bytes": 50571
   },
   "https://2026.emnlp.org/registration/": {
     "hash": "c57c027c46c2776e3419c1dca75fcc061216e6023d316011494862cf8b0274e8",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "emnlp",
     "conference": "EMNLP 2026",
     "label": "EMNLP 2026 Registration Information",
     "content_bytes": 35876
   },
+  "https://eccv.ecva.net/Conferences/2026/Dates": {
+    "hash": "4d3bcbb602c0a4210e54dab0ca72e9d84be5564635b95fabc7fda36084e57676",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "eccv",
+    "conference": "ECCV 2026",
+    "label": "ECCV 2026 Dates and Deadlines",
+    "content_bytes": 60743
+  },
   "https://ecai2028.eu/": {
     "hash": "9d972e7cb88941fd09337296f65fa80228f0e4e05896c72ef7c83a1f8f637ec5",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "ecai",
     "conference": "ECAI 2028",
     "label": "ECAI 2028 Official Website",
@@ -401,15 +401,15 @@
   },
   "https://iccv.thecvf.com/": {
     "hash": "f2493ff9f2c9b50f5b3ec40be1a73bdfc081068ae1004e658d58beca63c91216",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "iccv",
     "conference": "ICCV 2027",
     "label": "ICCV 官方页面",
-    "content_bytes": 34149
+    "content_bytes": 34135
   },
   "https://iclr.cc/Conferences/2027/CallForPapers": {
     "hash": "f41d6569ac74bb820324f69d44494c059b7aee386463d19aa625da34f11b3e06",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "iclr",
     "conference": "ICLR 2027",
     "label": "ICLR 2027 Call for Papers",
@@ -417,7 +417,7 @@
   },
   "https://iclr.cc/Conferences/2027/Dates": {
     "hash": "edd26a2f65b5f4c568d6976cc9f6efc990935b30de89e4eb173e4793eb867ada",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "iclr",
     "conference": "ICLR 2027",
     "label": "ICLR 2027 Dates and Deadlines",
@@ -425,7 +425,7 @@
   },
   "https://iclr.cc/Conferences/2027": {
     "hash": "706f47feda356a376f5181db0725254c1a8e696f7748d3d472a3c7933bb7e3ae",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "iclr",
     "conference": "ICLR 2027",
     "label": "ICLR 2027 Official Website",
@@ -433,7 +433,7 @@
   },
   "https://2027.aclweb.org/assets/docs/Sponsorship_brochure_for_ACL_2027_Conferences_-_2026-11-11.pdf": {
     "hash": "163e0c9215007b82a9fd5c44653ba2e043e77327bb8f9cd23849867ec18f88c1",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "emnlp",
     "conference": "EMNLP 2027",
     "label": "ACL 2027 Conferences Sponsorship Brochure",
@@ -441,111 +441,103 @@
   },
   "https://iclr.cc/Conferences/2027/CallForWorkshops": {
     "hash": "2a7b484a22f9e33589a6e9905494868f3c9d83572453fcb695a0732bb54233ab",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "iclr",
     "conference": "ICLR 2027",
     "label": "ICLR 2027 Workshop CFP",
     "content_bytes": 52583
   },
-  "https://iclr.cc/Conferences/2027/WorkshopGuidelines": {
-    "hash": "fa4a62e1d20ed6ef25e7e46bfc89902f75a26ef5fa8b878dd0036c096077bed0",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "iclr",
-    "conference": "ICLR 2027",
-    "label": "ICLR 2027 Workshop Proposal Guide",
-    "content_bytes": 65112
-  },
   "https://iclr.cc/Conferences/2027/CallForBlogPosts": {
     "hash": "1ac1ea5d8dbaefdfdaeb82d648bacd37d4bf8b1f1a7cb0e86afa5fe73cf55bcd",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "iclr",
     "conference": "ICLR 2027",
     "label": "ICLR 2027 Blog Posts CFP",
     "content_bytes": 50486
   },
+  "https://iclr.cc/Conferences/2027/WorkshopGuidelines": {
+    "hash": "fa4a62e1d20ed6ef25e7e46bfc89902f75a26ef5fa8b878dd0036c096077bed0",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "iclr",
+    "conference": "ICLR 2027",
+    "label": "ICLR 2027 Workshop Proposal Guide",
+    "content_bytes": 65112
+  },
   "https://icml.cc/Conferences/FutureMeetings": {
     "hash": "ec665fe49b237956769aeb41af811c31bdfbc2f5a55e7595ff0e706bb00764f9",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icml",
     "conference": "ICML 2027",
     "label": "ICML Future Meetings",
-    "content_bytes": 49647
+    "content_bytes": 49669
   },
   "https://icml.cc/Conferences/2027/Dates": {
     "hash": "a1a59d8614ebd9be74a3dceab39b863b959948e99fc4a884669084c75f608c44",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icml",
     "conference": "ICML 2027",
     "label": "ICML 2027 Meeting Dates",
-    "content_bytes": 57508
+    "content_bytes": 57530
   },
   "https://icml.cc/Conferences/2027/CallForPapers": {
     "hash": "7604d6bf49709e03c20ca49bd7be91414a368b924214a423305970f8ba12f071",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icml",
     "conference": "ICML 2027",
     "label": "ICML 2027 Call for Papers",
-    "content_bytes": 69737
+    "content_bytes": 69759
   },
   "https://icml.cc/Conferences/2027/Pricing": {
     "hash": "a9a5fc25f0f6e4e72118a6aae428a42234c24f694ca93b8d8e0a78c5a4be11e7",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icml",
     "conference": "ICML 2027",
     "label": "ICML 2027 Registration Pricing",
-    "content_bytes": 59603
+    "content_bytes": 59625
   },
   "https://icml.cc/Conferences/2027/AuthorInstructions": {
     "hash": "e6bcc21521c3f6a2e02a9a5d06f17f6c878bd15ca8abe0af8b71f85a5e1fb419",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icml",
     "conference": "ICML 2027",
     "label": "ICML 2027 Author Instructions",
-    "content_bytes": 84016
+    "content_bytes": 84038
   },
   "https://icml.cc/Conferences/2027/ReviewerInstructions": {
     "hash": "f91d05da562a4c2df3d2d6c5a1c7ef32f4e137a0afc8d3563d0b4e202240757a",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icml",
     "conference": "ICML 2027",
     "label": "ICML 2027 Reviewer Instructions",
-    "content_bytes": 97954
+    "content_bytes": 97976
   },
   "https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/": {
     "hash": "05ef15bb749595d71c0fb377bc0934c80fa9e746793e2720abee528ca0bee4ef",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icra",
     "conference": "ICRA 2027",
     "label": "ICRA 2027 Call for Papers",
     "content_bytes": 263758
   },
-  "https://2027.ieee-icra.org/contribute/call-for-art-in-robotics/": {
-    "hash": "3d9d3667b071f33e0bb5474db8a10557ea7758f948d224e13d96f26cbe56eaf1",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "icra",
-    "conference": "ICRA 2027",
-    "label": "ICRA 2027 Arts in Robotics CFP",
-    "content_bytes": 171434
-  },
-  "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/": {
-    "hash": "fbfebd668f1a395af56fa118d5b4ed42591ceae32d4d7cb7055c11bbed2e53b3",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "icra",
-    "conference": "ICRA 2027",
-    "label": "IEEE RAS ICRA Official Dates",
-    "content_bytes": 441699
-  },
   "https://2027.ieee-icra.org/attend/registration-information/": {
     "hash": "11cc125b1eb5e503254752a61b318d0c073adb2a1b0aa54f8c3cb3858c85fffd",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icra",
     "conference": "ICRA 2027",
     "label": "ICRA 2027 Registration Information",
     "content_bytes": 162273
   },
+  "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/": {
+    "hash": "fbfebd668f1a395af56fa118d5b4ed42591ceae32d4d7cb7055c11bbed2e53b3",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "icra",
+    "conference": "ICRA 2027",
+    "label": "IEEE RAS ICRA Official Dates",
+    "content_bytes": 441699
+  },
   "https://2027.ieee-icra.org/announcements/call-for-papers-accompanying-video-submission-period-updated/": {
     "hash": "d6a1e3f54b1745faa4b9929ab8c12b1e5e0e67aa0328aeda0dbb7ccefbaa4063",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icra",
     "conference": "ICRA 2027",
     "label": "ICRA 2027 Accompanying Video Submission Update",
@@ -553,39 +545,23 @@
   },
   "https://2027.ieee-icra.org/announcements/call-for-papers-submission-deadline-extended/": {
     "hash": "04842752f5757a0f7d8065a53cfd6f587e0d9c75bd350e09d51143e990b778b2",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icra",
     "conference": "ICRA 2027",
     "label": "ICRA 2027 Paper Deadline Extension",
     "content_bytes": 140083
   },
-  "https://2027.ieee-icra.org/contribute/call-for-competition/": {
-    "hash": "17ee9505dac34d7843ee3d80b8a477e90f37a75364dccf8dc8dfa6485a847a93",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://2027.ieee-icra.org/contribute/call-for-art-in-robotics/": {
+    "hash": "3d9d3667b071f33e0bb5474db8a10557ea7758f948d224e13d96f26cbe56eaf1",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icra",
     "conference": "ICRA 2027",
-    "label": "ICRA 2027 Competition CFP",
-    "content_bytes": 172044
-  },
-  "https://2027.ieee-icra.org/contribute/call-for-community-building-day/": {
-    "hash": "f6761153739e6310152a6e1808a1366749419dba409f2c1dfbdb6e0e70f3aff4",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "icra",
-    "conference": "ICRA 2027",
-    "label": "ICRA 2027 Community Building Day CFP",
-    "content_bytes": 166792
-  },
-  "https://2027.ieee-icra.org/contribute/call-for-satellite-conference-centers/": {
-    "hash": "8832f66d4fe74a8aea4c69d5396c983e8046372f0a779596982ce3fe4816a9d3",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "icra",
-    "conference": "ICRA 2027",
-    "label": "ICRA 2027 Satellite Conference Centers CFP",
-    "content_bytes": 165266
+    "label": "ICRA 2027 Arts in Robotics CFP",
+    "content_bytes": 171434
   },
   "https://2027.ieee-icra.org/announcements/call-for-satellite-conference-centers/": {
     "hash": "b585531abef6a813bc271f22b986cb408e205ee0f94a64515d873a1c8dd2f00a",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icra",
     "conference": "ICRA 2027",
     "label": "ICRA 2027 Satellite Conference Centers Announcement",
@@ -593,55 +569,79 @@
   },
   "https://2027.ieee-icra.org/contribute/call-for-workshop-and-tutorial/": {
     "hash": "32f4037cffbd61f5b0b3fe7b3888f6a32eeff4cd4f08b701af3597d0fd0e546a",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "icra",
     "conference": "ICRA 2027",
     "label": "ICRA 2027 Workshop and Tutorial CFP",
     "content_bytes": 149740
   },
-  "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/": {
-    "hash": "56675388176c9eb600ac35ecde888b838bab54c1e8b307494f5a54abaa2d9c68",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "ijcai",
-    "conference": "IJCAI 2027",
-    "label": "IJCAI 2027 Main Track CFP",
-    "content_bytes": 151180
+  "https://2027.ieee-icra.org/contribute/call-for-competition/": {
+    "hash": "17ee9505dac34d7843ee3d80b8a477e90f37a75364dccf8dc8dfa6485a847a93",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "icra",
+    "conference": "ICRA 2027",
+    "label": "ICRA 2027 Competition CFP",
+    "content_bytes": 172044
+  },
+  "https://2027.ieee-icra.org/contribute/call-for-community-building-day/": {
+    "hash": "f6761153739e6310152a6e1808a1366749419dba409f2c1dfbdb6e0e70f3aff4",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "icra",
+    "conference": "ICRA 2027",
+    "label": "ICRA 2027 Community Building Day CFP",
+    "content_bytes": 166792
+  },
+  "https://2027.ieee-icra.org/contribute/call-for-satellite-conference-centers/": {
+    "hash": "8832f66d4fe74a8aea4c69d5396c983e8046372f0a779596982ce3fe4816a9d3",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "icra",
+    "conference": "ICRA 2027",
+    "label": "ICRA 2027 Satellite Conference Centers CFP",
+    "content_bytes": 165266
+  },
+  "https://www.ieee-ras.org/event/2028-ieee-international-conference-on-robotics-and-automation-icra-74101/": {
+    "hash": "055656fa98a013e2e74faf0476af43e5903fd2c25a88eef54cf3384a43aa41e1",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "icra",
+    "conference": "ICRA 2028",
+    "label": "ICRA 2028 IEEE RAS Official Event Page",
+    "content_bytes": 817820
+  },
+  "https://www.ieee-ras.org/event/2030-ieee-international-conference-on-robotics-and-automation-icra-74057/": {
+    "hash": "f0024b285a8e8f40ae653a43425fe82b7eaac66561a0584514ff1dbd7a40ab92",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "icra",
+    "conference": "ICRA 2030",
+    "label": "ICRA 2030 IEEE RAS Official Event Page",
+    "content_bytes": 816143
+  },
+  "https://www.ieee-ras.org/event/2029-ieee-international-conference-on-robotics-and-automation-icra-68559/": {
+    "hash": "1511dfad829872bce0a20aaa79a3d791da9634b9f4345099e144188030728e13",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "icra",
+    "conference": "ICRA 2029",
+    "label": "ICRA 2029 IEEE RAS Official Event Page",
+    "content_bytes": 817959
   },
   "https://2027.ijcai.org/": {
     "hash": "a59d582fe48c49a954c9a55027feb24b07047b50b025d00409895a03c0ece844",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "ijcai",
     "conference": "IJCAI 2027",
     "label": "IJCAI 2027 Official Website",
     "content_bytes": 139858
   },
-  "https://www.ieee-ras.org/event/2028-ieee-international-conference-on-robotics-and-automation-icra-74101/": {
-    "hash": "f1252627b651fa84641927fa2271f221a6e8d74460988e02b1043e7abf9196fc",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "icra",
-    "conference": "ICRA 2028",
-    "label": "ICRA 2028 IEEE RAS Official Event Page",
-    "content_bytes": 817876
-  },
-  "https://www.ieee-ras.org/event/2030-ieee-international-conference-on-robotics-and-automation-icra-74057/": {
-    "hash": "18c1c1278b1dc6c68d1fa6e01b71f591da365e65034ca82059188bed9eb97983",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "icra",
-    "conference": "ICRA 2030",
-    "label": "ICRA 2030 IEEE RAS Official Event Page",
-    "content_bytes": 816199
-  },
-  "https://www.ieee-ras.org/event/2029-ieee-international-conference-on-robotics-and-automation-icra-68559/": {
-    "hash": "1fe020ff6435823c9c2ebc641a763cff92d2829e712fe879ccc574194d9f8364",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "icra",
-    "conference": "ICRA 2029",
-    "label": "ICRA 2029 IEEE RAS Official Event Page",
-    "content_bytes": 818015
+  "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/": {
+    "hash": "56675388176c9eb600ac35ecde888b838bab54c1e8b307494f5a54abaa2d9c68",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "ijcai",
+    "conference": "IJCAI 2027",
+    "label": "IJCAI 2027 Main Track CFP",
+    "content_bytes": 151169
   },
   "https://www.ijcai.org/future_conferences": {
     "hash": "46a5638aca9670acc4a9075721b9e125baa9b3965a35ec963768b0e28d28ae05",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "ijcai",
     "conference": "IJCAI 2027",
     "label": "IJCAI Future Conferences",
@@ -649,7 +649,7 @@
   },
   "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-arts-and-creativity/": {
     "hash": "67c37659f84bce5314872c5fa376924da9663fd282cead210a801c787779998e",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "ijcai",
     "conference": "IJCAI 2027",
     "label": "IJCAI 2027 AI, the Arts and Creativity CFP",
@@ -657,7 +657,7 @@
   },
   "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai4science/": {
     "hash": "5860c6ea7cc67a33d0105ecc6319c37e7933d8966f5ab5fb370684422b33e653",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "ijcai",
     "conference": "IJCAI 2027",
     "label": "IJCAI 2027 AI4Science CFP",
@@ -665,7 +665,7 @@
   },
   "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-and-health/": {
     "hash": "0413a9ced84a0e56c8d27dbc8e20053e1f29a8085674d461c8eded9dcc46ce9b",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "ijcai",
     "conference": "IJCAI 2027",
     "label": "IJCAI 2027 AI and Health CFP",
@@ -673,127 +673,127 @@
   },
   "https://2026.ijcai.org/press/": {
     "hash": "5f2107c2c847f72d221716a6f81874b1ec1afffaab1f3cd785c1472797365649",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "ijcai",
     "conference": "IJCAI 2027",
     "label": "IJCAI-ECAI 2026 Closing Press Report",
     "content_bytes": 389065
   },
-  "https://2027.naacl.org/": {
-    "hash": "3716960c202246ca55a0813c9c2aa81f588e090081169378562a78d3af9051da",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "naacl",
-    "conference": "NAACL 2027",
-    "label": "NAACL 2027 官方 Important Dates",
-    "content_bytes": 13386
-  },
   "https://2027.naacl.org/calls/main_conference_papers/": {
     "hash": "b99b7962f50ea6d00d6cf1faddc300cc3902b9d808bc563519e25a8d2edf05ef",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "naacl",
     "conference": "NAACL 2027",
     "label": "NAACL 2027 Main Conference CFP",
     "content_bytes": 23800
   },
-  "https://2027.naacl.org/calls/system_demonstration/": {
-    "hash": "7390c587ec30dbc3ce9780d8e293ada7a6c182bfac2bb7f065e426bd3487c77f",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://2027.naacl.org/": {
+    "hash": "3716960c202246ca55a0813c9c2aa81f588e090081169378562a78d3af9051da",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "naacl",
     "conference": "NAACL 2027",
-    "label": "NAACL 2027 System Demonstrations CFP",
-    "content_bytes": 22295
+    "label": "NAACL 2027 官方 Important Dates",
+    "content_bytes": 13386
   },
   "https://2027.naacl.org/calls/industry_track/": {
     "hash": "51ba9a404ead479ab31c26eef2bc099f9f5a77707187bfabb74028209d617427",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "naacl",
     "conference": "NAACL 2027",
     "label": "NAACL 2027 Industry Track CFP",
     "content_bytes": 32133
   },
+  "https://2027.naacl.org/calls/system_demonstration/": {
+    "hash": "7390c587ec30dbc3ce9780d8e293ada7a6c182bfac2bb7f065e426bd3487c77f",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "naacl",
+    "conference": "NAACL 2027",
+    "label": "NAACL 2027 System Demonstrations CFP",
+    "content_bytes": 22295
+  },
   "https://2027.ijcai.org/ijcai-2027-call-for-papers-ai-for-social-good/": {
     "hash": "cdf8843a9aca61c877bba8006416c281ef479d9e167806f202a0f620727f91c2",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "ijcai",
     "conference": "IJCAI 2027",
     "label": "IJCAI 2027 AI for Social Good CFP",
     "content_bytes": 137017
   },
-  "https://2027.naacl.org/calls/tutorials/": {
-    "hash": "62e6e84455797555541ab262c978e089291e8c2af23bd9f31f9286d539d03824",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "naacl",
-    "conference": "NAACL 2027",
-    "label": "NAACL 2027 Joint Tutorial CFP",
-    "content_bytes": 22869
-  },
-  "https://2027.naacl.org/calls/srw/": {
-    "hash": "ebf68eecb61d21d6c8389ff76dbe2f5754c6638dbe1ed629c028ab84cbf6d40b",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "naacl",
-    "conference": "NAACL 2027",
-    "label": "NAACL 2027 Student Research Workshop CFP",
-    "content_bytes": 16669
-  },
   "https://2027.naacl.org/calls/workshops/": {
     "hash": "b9bc330f7865f2093b1a574d107c25eb1c8634340cca752ffb89ef09ef912ac7",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "naacl",
     "conference": "NAACL 2027",
     "label": "NAACL 2027 Call for Workshop Proposals",
     "content_bytes": 24010
   },
+  "https://2027.naacl.org/calls/srw/": {
+    "hash": "ebf68eecb61d21d6c8389ff76dbe2f5754c6638dbe1ed629c028ab84cbf6d40b",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "naacl",
+    "conference": "NAACL 2027",
+    "label": "NAACL 2027 Student Research Workshop CFP",
+    "content_bytes": 16669
+  },
+  "https://2027.naacl.org/calls/tutorials/": {
+    "hash": "62e6e84455797555541ab262c978e089291e8c2af23bd9f31f9286d539d03824",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "naacl",
+    "conference": "NAACL 2027",
+    "label": "NAACL 2027 Joint Tutorial CFP",
+    "content_bytes": 22869
+  },
   "https://neurips.cc/Conferences/2026": {
     "hash": "761f7d476904feec094e8d7b2538e30dfb3d54d604d4bac6239033ad4ad2fc37",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "neurips",
     "conference": "NeurIPS 2026",
     "label": "NeurIPS 2026 Official Conference Page",
-    "content_bytes": 176267
+    "content_bytes": 176243
   },
   "https://neurips.cc/Conferences/2026/Dates": {
     "hash": "bfd52334852e33f66bf51356fc4aaddfdd5cd1ade9b4f597af22f49918a2bd80",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "neurips",
     "conference": "NeurIPS 2026",
     "label": "NeurIPS 2026 Dates and Deadlines",
-    "content_bytes": 134749
+    "content_bytes": 134725
   },
   "https://neurips.cc/Conferences/FutureMeetings": {
     "hash": "a9f077cedba360f8bd71de7eac95b457e49d51a4e44b20cce1b04bb1450d61f8",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "neurips",
     "conference": "NeurIPS 2027",
     "label": "NeurIPS Future Meetings",
-    "content_bytes": 50797
-  },
-  "https://neurips.cc/Register/": {
-    "hash": "22220d0c4cec3daaa8e20200225591a924e05e3b4c9eaadc89bf8cb4c2597e19",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "neurips",
-    "conference": "NeurIPS 2026",
-    "label": "NeurIPS 2026 Official Registration",
-    "content_bytes": 103670
-  },
-  "https://blog.neurips.cc/2026/08/27/navigating-neurips-2026-a-breakdown-of-the-multi-site-registration-process/": {
-    "hash": "6ddebd8c67320532e81c969045cd7abe9f994bd0c92ba310d7721e001e6e5795",
-    "checked_at": "2026-12-10T16:57:32.105Z",
-    "conference_id": "neurips",
-    "conference": "NeurIPS 2026",
-    "label": "NeurIPS 2026 Multi-Site Registration Process",
-    "content_bytes": 60872
+    "content_bytes": 50773
   },
   "https://acmweb2027.org/important-dates/": {
     "hash": "c75b2437408cf12d71d92ba1e861e1155cab8b4a34f97e0f3dc5b9daedce19a3",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
     "conference": "WWW 2027",
     "label": "ACM Web Conference 2027 Important Dates",
     "content_bytes": 115623
   },
+  "https://blog.neurips.cc/2026/08/27/navigating-neurips-2026-a-breakdown-of-the-multi-site-registration-process/": {
+    "hash": "6ddebd8c67320532e81c969045cd7abe9f994bd0c92ba310d7721e001e6e5795",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "neurips",
+    "conference": "NeurIPS 2026",
+    "label": "NeurIPS 2026 Multi-Site Registration Process",
+    "content_bytes": 60872
+  },
+  "https://neurips.cc/Register/": {
+    "hash": "22220d0c4cec3daaa8e20200225591a924e05e3b4c9eaadc89bf8cb4c2597e19",
+    "checked_at": "2026-12-11T18:20:16.801Z",
+    "conference_id": "neurips",
+    "conference": "NeurIPS 2026",
+    "label": "NeurIPS 2026 Official Registration",
+    "content_bytes": 103646
+  },
   "https://www2027.thewebconf.org/research-track-papers/": {
     "hash": "ccfd928307aa8a3781100bed2823aab4d9307ad0ab0ae672a937cd0d67eaf128",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
     "conference": "WWW 2027",
     "label": "ACM Web Conference 2027 Research Track CFP",
@@ -801,23 +801,23 @@
   },
   "https://www2027.thewebconf.org/demos/": {
     "hash": "4f2cb2e4485d0e0ef833c4966b47ec171025937cc1757885a7cd0614a2bafe07",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
     "conference": "WWW 2027",
     "label": "ACM Web Conference 2027 Demo Track CFP",
     "content_bytes": 114469
   },
-  "https://www2027.thewebconf.org/industry-innovation-forum/": {
-    "hash": "8de16682f0e85505545a562893821a3f3ecc4ca11b6d3fd5236350090a7baa21",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://www2027.thewebconf.org/resource-submissions/": {
+    "hash": "a923949a403fc9ccfa9b596278fa344cfc5e5b762e70030d56df91e5236b224f",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
     "conference": "WWW 2027",
-    "label": "ACM Web Conference 2027 Industry Innovation Forum CFP",
-    "content_bytes": 107601
+    "label": "ACM Web Conference 2027 Resource Track CFP",
+    "content_bytes": 119032
   },
   "https://www2027.thewebconf.org/phd-symposium/": {
     "hash": "3527cdd899753d21f81593ebc9bf0a3c7e647c778ff2526fb72ed8194cbbb89a",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
     "conference": "WWW 2027",
     "label": "ACM Web Conference 2027 PhD Symposium CFP",
@@ -825,50 +825,50 @@
   },
   "https://www2027.thewebconf.org/industry-showcase/": {
     "hash": "0db71bb99dd14960ae033fb1101049a06b3e7ab2d730b62d791f1ed3fb1f417e",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
     "conference": "WWW 2027",
     "label": "ACM Web Conference 2027 Industry Showcase CFP",
     "content_bytes": 108286
   },
-  "https://www2027.thewebconf.org/resource-submissions/": {
-    "hash": "a923949a403fc9ccfa9b596278fa344cfc5e5b762e70030d56df91e5236b224f",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://www2027.thewebconf.org/industry-innovation-forum/": {
+    "hash": "8de16682f0e85505545a562893821a3f3ecc4ca11b6d3fd5236350090a7baa21",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
     "conference": "WWW 2027",
-    "label": "ACM Web Conference 2027 Resource Track CFP",
-    "content_bytes": 119032
+    "label": "ACM Web Conference 2027 Industry Innovation Forum CFP",
+    "content_bytes": 107601
   },
   "https://www2027.thewebconf.org/workshops/": {
     "hash": "e67d17cd213f8a9744adf7d30b620f260babf4cba231cf0816bb8fdf95e73c43",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
     "conference": "WWW 2027",
     "label": "ACM Web Conference 2027 Accepted Workshops",
     "content_bytes": 140352
   },
-  "https://www2027.thewebconf.org/tutorials/": {
-    "hash": "722671bc75eb542ab5f8060601961b6880b7e9ee1aa4956a4e692eab2c41ae00",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://thewebconf.org/": {
+    "hash": "0f37a0402423f005233ae6bba6af066773d9fb745000c94619bd34b66120f4d4",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
-    "conference": "WWW 2027",
-    "label": "ACM Web Conference 2027 Tutorial CFP",
-    "content_bytes": 119161
+    "conference": "WWW 2028",
+    "label": "ACM Web Conference Series Future Conferences",
+    "content_bytes": 4197
   },
   "https://www2027.thewebconf.org/call-for-workshops/": {
     "hash": "a995f1079df448c369786f987b73843a69f7c9c5e98c6e2ca486e331adef0c34",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
     "conference": "WWW 2027",
     "label": "ACM Web Conference 2027 Workshop CFP",
     "content_bytes": 119702
   },
-  "https://thewebconf.org/": {
-    "hash": "0f37a0402423f005233ae6bba6af066773d9fb745000c94619bd34b66120f4d4",
-    "checked_at": "2026-12-10T16:57:32.105Z",
+  "https://www2027.thewebconf.org/tutorials/": {
+    "hash": "722671bc75eb542ab5f8060601961b6880b7e9ee1aa4956a4e692eab2c41ae00",
+    "checked_at": "2026-12-11T18:20:16.801Z",
     "conference_id": "www",
-    "conference": "WWW 2028",
-    "label": "ACM Web Conference Series Future Conferences",
-    "content_bytes": 4197
+    "conference": "WWW 2027",
+    "label": "ACM Web Conference 2027 Tutorial CFP",
+    "content_bytes": 119161
   }
 }
